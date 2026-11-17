@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Posid PDF - Microsoft Store MSIX manifest (requested version 1.0.0).
+  Identity Name / Publisher / PublisherDisplayName are copied from the
+  Partner Center Product identity screenshot dated 2026-11-11.
+
+  IMPORTANT BEFORE BUILDING:
+  - Set Application/@Id to the SAME Id used in the last published MSIX.
+    This value is not visible in Partner Center's Product identity screenshot.
+  - Version 1.0.0.0 is only suitable as an update if it is HIGHER than the
+    applicable previously published package version. The Store's final
+    component is reserved and must remain 0 when building the package.
+  - Stage PDFCompare.exe and Assets/*.png alongside this manifest.
+-->
+<Package
+    xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+    xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+    xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+    xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+    IgnorableNamespaces="uap uap10 rescap">
+
+  <Identity
+      Name="NUNI.PosidPDF"
+      Publisher="CN=A2F46BCC-6834-4112-920A-C129E2958D6B"
+      Version="1.0.0.0"
+      ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>Posid PDF</DisplayName>
+    <PublisherDisplayName>NUNI</PublisherDisplayName>
+    <Description>PDF 보기, 비교, 편집, 스마트 인쇄 및 발표 기능을 제공하는 데스크톱 PDF 도구</Description>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Resources>
+    <Resource Language="ko-kr" />
+  </Resources>
+
+  <Dependencies>
+    <TargetDeviceFamily
+        Name="Windows.Desktop"
+        MinVersion="10.0.19041.0"
+        MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Applications>
+    <Application
+        Id="__EXISTING_APPLICATION_ID__"
+        Executable="PDFCompare.exe"
+        uap10:RuntimeBehavior="packagedClassicApp"
+        uap10:TrustLevel="mediumIL">
+      <uap:VisualElements
+          DisplayName="Posid PDF"
+          Description="PDF 보기, 비교, 편집, 스마트 인쇄 및 발표"
+          BackgroundColor="transparent"
+          Square150x150Logo="Assets\Square150x150Logo.png"
+          Square44x44Logo="Assets\Square44x44Logo.png" />
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

@@ -35,7 +35,7 @@ python -c "import PyQt6; print(PyQt6.__file__)"
 ### 기본 빌드
 
 ```powershell
-python build.py --target posid --version 2.3.0 --release-date 2026-11-03
+python build.py --target posid --version 1.1.1 --release-date 2026-11-12
 ```
 
 ### 인자

@@ -8,3 +8,6 @@ PyMuPDF>=2.0
 
 # 한글/오피스 COM 변환
 pywin32>=306
+
+# 빌드 아이콘 생성 (scripts/make_icons.py)
+Pillow>=10.0
